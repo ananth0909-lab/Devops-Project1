@@ -1,0 +1,2 @@
+echo "This is the content of file1"
+echo "This is the content of 2nd file"
